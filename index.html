@@ -1,0 +1,203 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jyoti Kumari | Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Navigation -->
+<header>
+    <nav class="navbar">
+        <h2 class="logo">Jyoti<span>.</span></h2>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">☰</button>
+        <button class="theme-btn" id="themeBtn" aria-label="Toggle theme">🌙</button>
+    </nav>
+</header>
+
+<!-- Home Section -->
+<section id="home" class="hero">
+    <div class="hero-content">
+        <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+        <h1>Hello, I'm <span>Jyoti Kumari</span></h1>
+        <h2>Student | Computer Enthusiast</h2>
+        <p>
+            Welcome to my personal portfolio. I am passionate about
+            learning new technologies, developing my skills and
+            building a successful career.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#about" class="btn">About Me</a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+    </div>
+
+    <div class="hero-image">
+        <!-- Put your profile photo in this folder -->
+        <img src="jyoti.jpg" alt="Jyoti Kumari profile photo">
+    </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="section">
+    <h2 class="section-title">About <span>Me</span></h2>
+
+    <div class="about-content">
+        <div>
+            <h3>Who Am I?</h3>
+            <p>
+                My name is Jyoti Kumari. I am a motivated and hardworking
+                student who is interested in computer technology.
+                I enjoy learning new things and improving my knowledge.
+                My goal is to develop professional skills and achieve
+                success in my career.
+            </p>
+        </div>
+
+        <div class="personal-info">
+            <p><b>Name:</b> Jyoti Kumari</p>
+            <p><b>Profession:</b> Student</p>
+            <p><b>Interest:</b> Computer Technology</p>
+            <p><b>Email:</b> your-email@example.com</p>
+            <p><b>Location:</b> Your City, India</p>
+        </div>
+    </div>
+</section>
+
+<!-- Education Section -->
+<section id="education" class="section alternate">
+    <h2 class="section-title">My <span>Education</span></h2>
+
+    <div class="education-container">
+        <div class="education-card">
+            <h3>School Education</h3>
+            <p>10th / 12th Standard</p>
+            <p>School Name: Add Your School Name</p>
+            <p>Year: Add Passing Year</p>
+        </div>
+
+        <div class="education-card">
+            <h3>Computer Course</h3>
+            <p>Computer Education / COPA</p>
+            <p>Institute: Add Institute Name</p>
+            <p>Year: Add Course Year</p>
+        </div>
+
+        <div class="education-card">
+            <h3>Other Qualification</h3>
+            <p>Add your qualification here.</p>
+            <p>Institute: Add Institute Name</p>
+            <p>Year: Add Year</p>
+        </div>
+    </div>
+</section>
+
+<!-- Skills Section -->
+<section id="skills" class="section">
+    <h2 class="section-title">My <span>Skills</span></h2>
+
+    <div class="skills-container">
+        <div class="skill-card">
+            <h3>HTML</h3>
+            <p>Webpage Structure</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>CSS</h3>
+            <p>Web Design and Styling</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>JavaScript</h3>
+            <p>Basic Web Interactivity</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>MS Word</h3>
+            <p>Document Preparation</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>MS Excel</h3>
+            <p>Spreadsheet Skills</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Communication</h3>
+            <p>Teamwork and Communication</p>
+        </div>
+    </div>
+</section>
+
+<!-- Projects Section -->
+<section id="projects" class="section alternate">
+    <h2 class="section-title">My <span>Projects</span></h2>
+
+    <div class="projects-container">
+        <div class="project-card">
+            <div class="project-icon">🌐</div>
+            <h3>Personal Portfolio</h3>
+            <p>A personal website created using HTML, CSS and JavaScript.</p>
+        </div>
+
+        <div class="project-card">
+            <div class="project-icon">💻</div>
+            <h3>Computer Assignment</h3>
+            <p>Computer-related practical and documentation work.</p>
+        </div>
+
+        <div class="project-card">
+            <div class="project-icon">📄</div>
+            <h3>MS Office Project</h3>
+            <p>Document and spreadsheet preparation using MS Office.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="section">
+    <h2 class="section-title">Contact <span>Me</span></h2>
+
+    <div class="contact-container">
+        <div class="contact-info">
+            <h3>Let's Connect!</h3>
+            <p>Email: your-email@example.com</p>
+            <p>Phone: +91 XXXXX XXXXX</p>
+            <p>Location: Your City, India</p>
+        </div>
+
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <textarea id="message" placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <h3>Jyoti Kumari</h3>
+    <p>Personal Portfolio Website</p>
+    <p>© <span id="year"></span> Jyoti Kumari. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
